@@ -1,13 +1,13 @@
 import React from "react";
 import Hearts from "./Hearts";
-import img1 from './Assets/img1.jpeg'
-import img2 from './Assets/img2.jpeg'
-import img3 from './Assets/img3.jpeg'
-import img4 from './Assets/img4.jpeg'
-import img5 from './Assets/img5.jpeg'
-import img6 from './Assets/img6.jpeg'
+import img1 from "../Vapp/Assets/img1.jpeg";
+import img2 from "../Vapp/Assets/img2.jpeg";
+import img3 from "../Vapp/Assets/img3.jpeg";
+import img4 from "../Vapp/Assets/img4.jpeg";
+import img5 from "../Vapp/Assets/img5.jpeg";
+import img6 from "../Vapp/Assets/img6.jpeg";
 const photos = [
-  { img: img1, caption: "Sweet hello" },
+    { img: img1, caption: "Cute" },
   { img: img2, caption: "True smile" },
   { img: img3, caption: "Perfect day" },
   { img: img4, caption: "Only us" },
@@ -21,7 +21,7 @@ export default function PolaroidScreen({ onBack }) {
       <Hearts />
 
       <div className="card polaroid-card">
-        <h1>Look at this cutie 😭</h1>
+        <h1>Look at this handsome 😭</h1>
 
         <div className="polaroid-grid">
           {photos.map((p, i) => (

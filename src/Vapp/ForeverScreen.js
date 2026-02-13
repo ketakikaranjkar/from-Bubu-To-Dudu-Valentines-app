@@ -1,5 +1,5 @@
 import React from "react";
-import vid from "./Assets/valentines.MOV"
+import vid from "./Assets/valentines.mp4"
 export default function ForeverScreen({ onRestart }) {
   return (
     <div className="app">

@@ -1,8 +1,8 @@
 import React, { useState } from "react";
 import "./App.css";
-import first from "./Assets/First.GIF";
-import second from "./Assets/Second.GIF";
-import angry from "./Assets/Angry.GIF";
+import first from "./Assets/First.gif";
+import second from "./Assets/Second.gif";
+import angry from "./Assets/Angry.gif";
 import cat from "./Assets/Cat.GIF";
 import wish from "./Assets/wish.GIF";
 import GiftsScreen from "./GiftsScreen";

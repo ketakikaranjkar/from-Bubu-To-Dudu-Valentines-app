@@ -6,10 +6,10 @@ import LetterScreen from "./LetterScreen";
 import PolaroidScreen from "./PolaroidScreen";
 import ForeverScreen from "./ForeverScreen";
 import card1 from "./Assets/card1.GIF";
-import card2 from "./Assets/card2.GIF";
+import card2 from "./Assets/card2.gif";
 import card3 from "./Assets/card3.GIF";
 import Fcard1 from "./Assets/Card1.1.GIF";
-import Fcard2 from "./Assets/card2.2.GIF";
+import Fcard2 from "./Assets/card2.2.gif";
 import Fcard3 from "./Assets/card3.3.GIF";
 
 const giftData = [
