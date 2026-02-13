@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/from-Bubu-To-Dudu-Valentines-app/static/css/main.5481c7d8.css",
+    "main.js": "/from-Bubu-To-Dudu-Valentines-app/static/js/main.f2537dc8.js",
+    "static/js/453.fd2f0c4a.chunk.js": "/from-Bubu-To-Dudu-Valentines-app/static/js/453.fd2f0c4a.chunk.js",
+    "static/media/Cat.GIF": "/from-Bubu-To-Dudu-Valentines-app/static/media/Cat.43309128de4389c7e816.GIF",
+    "static/media/valentines.mp4": "/from-Bubu-To-Dudu-Valentines-app/static/media/valentines.85cb9361ca3608518b7b.mp4",
+    "static/media/Angry.gif": "/from-Bubu-To-Dudu-Valentines-app/static/media/Angry.650588a69a25cc66461e.gif",
+    "static/media/img6.jpeg": "/from-Bubu-To-Dudu-Valentines-app/static/media/img6.55324d9511e0a8960837.jpeg",
+    "static/media/wish.GIF": "/from-Bubu-To-Dudu-Valentines-app/static/media/wish.92cfa25165b3e78ca27c.GIF",
+    "static/media/img5.jpeg": "/from-Bubu-To-Dudu-Valentines-app/static/media/img5.05fac89d4098ca253d02.jpeg",
+    "static/media/First.gif": "/from-Bubu-To-Dudu-Valentines-app/static/media/First.bb25ac0eff654ce5569e.gif",
+    "static/media/img1.jpeg": "/from-Bubu-To-Dudu-Valentines-app/static/media/img1.c24dffee5af840f3521e.jpeg",
+    "static/media/img2.jpeg": "/from-Bubu-To-Dudu-Valentines-app/static/media/img2.1836c5a13655bb51b16d.jpeg",
+    "static/media/img3.jpeg": "/from-Bubu-To-Dudu-Valentines-app/static/media/img3.3013990bdb7b3b6d2036.jpeg",
+    "static/media/Second.gif": "/from-Bubu-To-Dudu-Valentines-app/static/media/Second.70d35977f686c0595e79.gif",
+    "static/media/img4.jpeg": "/from-Bubu-To-Dudu-Valentines-app/static/media/img4.0b935e628f0e3d15b53c.jpeg",
+    "static/media/card3.GIF": "/from-Bubu-To-Dudu-Valentines-app/static/media/card3.9c5a4c38e8c31e1513ac.GIF",
+    "static/media/card2.gif": "/from-Bubu-To-Dudu-Valentines-app/static/media/card2.78bd10eb6cceca0761b6.gif",
+    "static/media/Card1.1.GIF": "/from-Bubu-To-Dudu-Valentines-app/static/media/Card1.1.9bc9a8ec7a0c9974db10.GIF",
+    "static/media/card3.3.GIF": "/from-Bubu-To-Dudu-Valentines-app/static/media/card3.3.4627f0e180011e6e72d9.GIF",
+    "static/media/card1.GIF": "/from-Bubu-To-Dudu-Valentines-app/static/media/card1.9677d93f06b222de1d1e.GIF",
+    "static/media/card2.2.gif": "/from-Bubu-To-Dudu-Valentines-app/static/media/card2.2.f90e54650bad5898127c.gif",
+    "index.html": "/from-Bubu-To-Dudu-Valentines-app/index.html",
+    "main.5481c7d8.css.map": "/from-Bubu-To-Dudu-Valentines-app/static/css/main.5481c7d8.css.map",
+    "main.f2537dc8.js.map": "/from-Bubu-To-Dudu-Valentines-app/static/js/main.f2537dc8.js.map",
+    "453.fd2f0c4a.chunk.js.map": "/from-Bubu-To-Dudu-Valentines-app/static/js/453.fd2f0c4a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5481c7d8.css",
+    "static/js/main.f2537dc8.js"
+  ]
+}
